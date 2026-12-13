@@ -2,8 +2,8 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IELTS Studio | Ng?c H�a</title>
-<meta name="description" content="L? tr�nh IELTS Academic 12 tu?n d�nh cho Ng?c H�a.">
+<title>IELTS Studio | Ngọc Hòa</title>
+<meta name="description" content="Lộ trình IELTS Academic 12 tuần dành cho Ngọc Hòa.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>:root{--bg:#f5f7f1;--ink:#1b2c27;--muted:#53655c;--line:#e0e7db;--green:#205644;--deep:#183f34;--lime:#d7f18a;--white:#fff;--lav:#efe9fc;--sans:"Be Vietnam Pro",system-ui,sans-serif;--display:"Manrope",var(--sans)}
 *{box-sizing:border-box}
@@ -103,33 +103,33 @@ button[disabled]{cursor:default;opacity:.55}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="#today"><span class="mark" aria-hidden="true">?</span> IELTS<span>Studio</span></a><nav aria-label="Di?u hu?ng"><a href="#today">H�m nay</a><a href="#mocks">Thi th?</a><a href="#roadmap">L? tr�nh</a><a href="#progress">Ti?n d?</a><a href="#resources">T�i li?u</a></nav><span class="profile" aria-label="Ng?c H�a">NH</span></div></header>
+<header class="top"><div class="wrap nav"><a class="brand" href="#today"><span class="mark" aria-hidden="true">◒</span> IELTS<span>Studio</span></a><nav aria-label="Điều hướng"><a href="#today">Hôm nay</a><a href="#mocks">Thi thử</a><a href="#roadmap">Lộ trình</a><a href="#progress">Tiến độ</a><a href="#resources">Tài liệu</a></nav><span class="profile" aria-label="Ngọc Hòa">NH</span></div></header>
 <main class="wrap" id="main"></main>
-<footer class="wrap foot"><span>IELTS Studio � Ng?c H�a</span><span>IELTS Academic � Ti?n d? luu tr�n tr�nh duy?t n�y</span></footer>
+<footer class="wrap foot"><span>IELTS Studio · Ngọc Hòa</span><span>IELTS Academic · Tiến độ lưu trên trình duyệt này</span></footer>
 <dialog id="practice" aria-labelledby="modal-title"><div id="modal"></div></dialog>
 <script>
 const weeks = [
-  {title:"Ch?n do�n tr�n m�y", theme:"Education", listen:"D�nh v?n, s? li?u v� t? lo?i", goal:"L�m d? chua xem trong hai bu?i d?u, sau d� ch?n 2 l?i Listening v� 1 di?m ngh?n Writing.", lex:"access to education|tuition fees|learning outcomes|vocational training", issues:["University tuition should be free for all students.","Schools should teach practical skills alongside academic subjects.","Online courses can replace most classroom teaching."]},
-  {title:"Nghe c?m, vi?t do?n", theme:"Work", listen:"N?i �m v� tr?ng �m", goal:"Ch�p ch�nh t? 30 gi�y v� vi?t m?t do?n c� v� d? gi?i th�ch du?c lu?n di?m.", lex:"flexible working|staff retention|career progression|job security", issues:["Employers should allow staff to work from home whenever possible.","A shorter working week benefits both workers and businesses.","Job satisfaction is more important than a high salary."]},
-  {title:"B?t b?y & vi?t overview", theme:"Transport", listen:"T? ch? hu?ng v� th�ng tin b? s?a", goal:"Gi?i th�ch du?c 5 c�u nghe sai v� vi?t overview v?i hai d?c di?m n?i b?t.", lex:"traffic congestion|public transport fares|commuting patterns|pedestrian safety", issues:["Cities should make public transport free.","Private cars should be restricted in city centres.","Governments should spend more on railways than on roads."]},
-  {title:"Paraphrase & m?ch l?p lu?n", theme:"Health", listen:"D?ng nghia v� di?n d?t l?i", goal:"L�m mini mock, hu?ng t?i 30/40 Listening v� s?a m?t b�i Task 2 theo rubric.", lex:"preventive care|public health campaigns|sedentary lifestyles|access to treatment", issues:["Governments should tax sugary drinks.","Schools should provide a free healthy lunch to every child.","Public funds should prioritise prevention over treatment."]},
-  {title:"Multiple choice & ph?n bi?n", theme:"Technology", listen:"Lo?i phuong �n g�y nhi?u", goal:"Ghi b?ng ch?ng cho m?i l?a ch?n v� tri?n khai m?t ph?n bi?n c� gi?i h?n.", lex:"digital literacy|data privacy|automated decisions|the digital divide", issues:["Schools should ban smartphones during lessons.","Artificial intelligence will improve education for most learners.","Digital skills should be taught to adults through publicly funded programmes."]},
-  {title:"Matching & so s�nh s? li?u", theme:"Environment", listen:"Ngu?i n�i, l?a ch?n v� th�i d?", goal:"G?n d�ng ph�t bi?u v?i ngu?i n�i v� m� t? ba so s�nh c� s? li?u.", lex:"carbon emissions|renewable energy|waste reduction|household consumption", issues:["Individuals can do more than companies to reduce waste.","Governments should subsidise renewable energy.","Single-use packaging should be banned."]},
-  {title:"Lecture & c�u ph?c", theme:"Cities", listen:"T�n hi?u chuy?n y trong b�i gi?ng", goal:"T�m t?t b? c?c b�i nghe v� s?a ba l?i c�u ph?c l?p l?i.", lex:"affordable housing|urban planning|green spaces|population density", issues:["City governments should limit the height of new buildings.","Public parks should be prioritised over car parks.","Rent controls improve life for most city residents."]},
-  {title:"Ap l?c th?i gian", theme:"Media", listen:"Nghe m?t lu?t v� chuy?n c�u", goal:"Hu?ng t?i 33/40 Listening v� ho�n th�nh c? hai Writing tasks trong 60 ph�t.", lex:"media literacy|reliable sources|advertising revenue|online misinformation", issues:["News outlets should make all online articles free to read.","Social media companies should fact-check widely shared posts.","Advertising aimed at children should be restricted."]},
-  {title:"Ch�nh x�c du?i �p l?c", theme:"Culture", listen:"Gi?i h?n t?, ch�nh t? v� s? nhi?u", goal:"Gi?m l?i h�nh th?c khi nghe v� ki?m tra d? da du?c tr? l?i d?y d?.", lex:"cultural heritage|public funding|local traditions|arts education", issues:["Museums should offer free entry to all visitors.","Local traditions should be taught in schools.","Governments should spend more on science than on the arts."]},
-  {title:"Thi th? & ch?a s�u", theme:"Travel", listen:"Gi? nh?p khi g?p c�u kh�", goal:"L�m mock m?i v� ghi nguy�n nh�n t?ng l?i tru?c khi l�m l?i c�u.", lex:"sustainable tourism|seasonal employment|local businesses|visitor numbers", issues:["Popular tourist destinations should limit visitor numbers.","Tourists should pay a fee to preserve natural attractions.","International travel does more harm than good to local communities."]},
-  {title:"?n d?nh band m?c ti�u", theme:"Research", listen:"D?i gi?ng, t?c d? v� ch? d?", goal:"Hu?ng t?i 35/40 Listening tr�n d? m?i v� xin ph?n h?i cho m?t b�i Writing.", lex:"research funding|evidence-based policy|scientific findings|public interest", issues:["Publicly funded research should be freely available to everyone.","Universities should prioritise applied research over basic research.","Governments should fund research into problems that affect their own citizens first."]},
-  {title:"T?ng duy?t", theme:"Community", listen:"Chi?n thu?t c� nh�n", goal:"Do l?i c? b?n k? nang tr�n d? m?i v� ch?t ba di?m c?n l�m trong ng�y thi.", lex:"community engagement|social cohesion|voluntary work|public services", issues:["People should be encouraged to volunteer in their local area.","Community centres deserve more funding than large sports venues.","Everyone should take part in local government decisions."]}
+  {title:"Chẩn đoán trên máy", theme:"Education", listen:"Đánh vần, số liệu và từ loại", goal:"Làm đề chưa xem trong hai buổi đầu, sau đó chọn 2 lỗi Listening và 1 điểm nghẽn Writing.", lex:"access to education|tuition fees|learning outcomes|vocational training", issues:["University tuition should be free for all students.","Schools should teach practical skills alongside academic subjects.","Online courses can replace most classroom teaching."]},
+  {title:"Nghe cụm, viết đoạn", theme:"Work", listen:"Nối âm và trọng âm", goal:"Chép chính tả 30 giây và viết một đoạn có ví dụ giải thích được luận điểm.", lex:"flexible working|staff retention|career progression|job security", issues:["Employers should allow staff to work from home whenever possible.","A shorter working week benefits both workers and businesses.","Job satisfaction is more important than a high salary."]},
+  {title:"Bắt bẫy & viết overview", theme:"Transport", listen:"Từ chỉ hướng và thông tin bị sửa", goal:"Giải thích được 5 câu nghe sai và viết overview với hai đặc điểm nổi bật.", lex:"traffic congestion|public transport fares|commuting patterns|pedestrian safety", issues:["Cities should make public transport free.","Private cars should be restricted in city centres.","Governments should spend more on railways than on roads."]},
+  {title:"Paraphrase & mạch lập luận", theme:"Health", listen:"Đồng nghĩa và diễn đạt lại", goal:"Làm mini mock, hướng tới 30/40 Listening và sửa một bài Task 2 theo rubric.", lex:"preventive care|public health campaigns|sedentary lifestyles|access to treatment", issues:["Governments should tax sugary drinks.","Schools should provide a free healthy lunch to every child.","Public funds should prioritise prevention over treatment."]},
+  {title:"Multiple choice & phản biện", theme:"Technology", listen:"Loại phương án gây nhiễu", goal:"Ghi bằng chứng cho mỗi lựa chọn và triển khai một phản biện có giới hạn.", lex:"digital literacy|data privacy|automated decisions|the digital divide", issues:["Schools should ban smartphones during lessons.","Artificial intelligence will improve education for most learners.","Digital skills should be taught to adults through publicly funded programmes."]},
+  {title:"Matching & so sánh số liệu", theme:"Environment", listen:"Người nói, lựa chọn và thái độ", goal:"Gắn đúng phát biểu với người nói và mô tả ba so sánh có số liệu.", lex:"carbon emissions|renewable energy|waste reduction|household consumption", issues:["Individuals can do more than companies to reduce waste.","Governments should subsidise renewable energy.","Single-use packaging should be banned."]},
+  {title:"Lecture & câu phức", theme:"Cities", listen:"Tín hiệu chuyển ý trong bài giảng", goal:"Tóm tắt bố cục bài nghe và sửa ba lỗi câu phức lặp lại.", lex:"affordable housing|urban planning|green spaces|population density", issues:["City governments should limit the height of new buildings.","Public parks should be prioritised over car parks.","Rent controls improve life for most city residents."]},
+  {title:"Áp lực thời gian", theme:"Media", listen:"Nghe một lượt và chuyển câu", goal:"Hướng tới 33/40 Listening và hoàn thành cả hai Writing tasks trong 60 phút.", lex:"media literacy|reliable sources|advertising revenue|online misinformation", issues:["News outlets should make all online articles free to read.","Social media companies should fact-check widely shared posts.","Advertising aimed at children should be restricted."]},
+  {title:"Chính xác dưới áp lực", theme:"Culture", listen:"Giới hạn từ, chính tả và số nhiều", goal:"Giảm lỗi hình thức khi nghe và kiểm tra đề đã được trả lời đầy đủ.", lex:"cultural heritage|public funding|local traditions|arts education", issues:["Museums should offer free entry to all visitors.","Local traditions should be taught in schools.","Governments should spend more on science than on the arts."]},
+  {title:"Thi thử & chữa sâu", theme:"Travel", listen:"Giữ nhịp khi gặp câu khó", goal:"Làm mock mới và ghi nguyên nhân từng lỗi trước khi làm lại câu.", lex:"sustainable tourism|seasonal employment|local businesses|visitor numbers", issues:["Popular tourist destinations should limit visitor numbers.","Tourists should pay a fee to preserve natural attractions.","International travel does more harm than good to local communities."]},
+  {title:"Ổn định band mục tiêu", theme:"Research", listen:"Đổi giọng, tốc độ và chủ đề", goal:"Hướng tới 35/40 Listening trên đề mới và xin phản hồi cho một bài Writing.", lex:"research funding|evidence-based policy|scientific findings|public interest", issues:["Publicly funded research should be freely available to everyone.","Universities should prioritise applied research over basic research.","Governments should fund research into problems that affect their own citizens first."]},
+  {title:"Tổng duyệt", theme:"Community", listen:"Chiến thuật cá nhân", goal:"Đo lại cả bốn kỹ năng trên đề mới và chốt ba điểm cần làm trong ngày thi.", lex:"community engagement|social cohesion|voluntary work|public services", issues:["People should be encouraged to volunteer in their local area.","Community centres deserve more funding than large sports venues.","Everyone should take part in local government decisions."]}
 ];
 const days = [
-  ["Nghe chi ti?t", "L?p lu?n ro quan di?m", "D?c t�m lu?n di?m", 65, "D?c m?t b�i ng?n v? ch? d? tu?n. G?ch lu?n di?m ch�nh v� ghi hai c�u l�m b?ng ch?ng."],
-  ["Nghe th�ng tin b? d�nh ch�nh", "Vi?t Task 1 t? b?ng", "N�i theo tr?i nghi?m", 75, "Chu?n b? 1 ph�t r?i n�i 2 ph�t v? m?t tr?i nghi?m li�n quan d?n ch? d? tu?n. Nghe l?i v� ghi noi b? ng?p ng?ng."],
-  ["Nghe d?ng nghia", "Ph�t tri?n v� d?", "T? v?ng theo c?m", 65, "Tra nghia v� c�ch k?t h?p c?a b?n c?m b�n du?i. Vi?t m?t c�u m?i cho m?i c?m r?i d?c to."],
-  ["Nghe v� ph�n bi?t ngu?i n�i", "Nh�m s? li?u Task 1", "Reading c� b?m gi?", 80, "L�m m?t passage Academic Reading trong 20 ph�t. V?i m?i c�u sai, ch? ra v? tr� b?ng ch?ng."],
-  ["Nghe ghi ch� b�i gi?ng", "Vi?t Task 2 c� b?m gi?", "Speaking Part 3", 85, "N�i 60-90 gi�y cho m?i c�u: V?n d? n�y ?nh hu?ng d?n ai? Xu hu?ng c� th? thay d?i th? n�o trong 10 nam t?i?"],
-  ["Nghe m?t lu?t", "Vi?t l?i do?n y?u nh?t", "On t? v� paraphrase", 60, "Che danh s�ch t?. Nh? l?i b?n c?m da h?c, sau d� vi?t l?i hai c�u d�i c?a b�i Writing theo c�ch ro hon."],
-  ["Do ti?n d? Listening", "R� b�i theo 4 ti�u ch�", "T?ng k?t tu?n", 90, "Ghi l?i l?p l?i nhi?u nh?t v� m?t h�nh d?ng c? th? cho tu?n t?i. Tu?n 1, 4, 8 v� 12, d�ng m?t d? m?i d? do ti?n d?."]
+  ["Nghe chi tiết", "Lập luận rõ quan điểm", "Đọc tìm luận điểm", 65, "Đọc một bài ngắn về chủ đề tuần. Gạch luận điểm chính và ghi hai câu làm bằng chứng."],
+  ["Nghe thông tin bị đính chính", "Viết Task 1 từ bảng", "Nói theo trải nghiệm", 75, "Chuẩn bị 1 phút rồi nói 2 phút về một trải nghiệm liên quan đến chủ đề tuần. Nghe lại và ghi nơi bị ngập ngừng."],
+  ["Nghe đồng nghĩa", "Phát triển ví dụ", "Từ vựng theo cụm", 65, "Tra nghĩa và cách kết hợp của bốn cụm bên dưới. Viết một câu mới cho mỗi cụm rồi đọc to."],
+  ["Nghe và phân biệt người nói", "Nhóm số liệu Task 1", "Reading có bấm giờ", 80, "Làm một passage Academic Reading trong 20 phút. Với mỗi câu sai, chỉ ra vị trí bằng chứng."],
+  ["Nghe ghi chú bài giảng", "Viết Task 2 có bấm giờ", "Speaking Part 3", 85, "Nói 60–90 giây cho mỗi câu: Vấn đề này ảnh hưởng đến ai? Xu hướng có thể thay đổi thế nào trong 10 năm tới?"],
+  ["Nghe một lượt", "Viết lại đoạn yếu nhất", "Ôn từ và paraphrase", 60, "Che danh sách từ. Nhớ lại bốn cụm đã học, sau đó viết lại hai câu dài của bài Writing theo cách rõ hơn."],
+  ["Đo tiến độ Listening", "Rà bài theo 4 tiêu chí", "Tổng kết tuần", 90, "Ghi lỗi lặp lại nhiều nhất và một hành động cụ thể cho tuần tới. Tuần 1, 4, 8 và 12, dùng một đề mới để đo tiến độ."]
 ];
 const sample = "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test";
 const scoring = "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail";
@@ -137,12 +137,12 @@ const rubric = "https://ielts.org/cdn/Guides/ielts-writing-band-descriptors.pdf"
 const listenVideo = "https://www.youtube.com/watch?v=q8qmJeBxk4Q";
 const writingVideo = "https://www.youtube.com/watch?v=E3U1Y1jgGls";
 const resources = [
-  ["D? m?u IELTS Academic","Audio, d? v� d�p �n ch�nh th?c. D�ng d? chua l�m ? c�c m?c do ti?n d?.",sample],
-  ["Thang di?m IELTS","Tra di?m Listening /40, c�ch t�nh Overall v� ti�u ch� ch?m t?ng k? nang.",scoring],
-  ["Writing Band Descriptors","D?i chi?u b�i vi?t v?i b?n ti�u ch� ch?m ch�nh th?c c?a IELTS.",rubric],
-  ["Listening Tips � IELTS Liz","Video ti?ng Anh v? quy t?c l�m b�i Listening, gi?i h?n s? t? v� c�ch chu?n b?.",listenVideo],
-  ["Bar Chart � IELTS Liz","Video ti?ng Anh hu?ng d?n ph�n t�ch v� tr�nh b�y s? li?u Task 1.",writingVideo],
-  ["Video h?c theo k? nang � IELTS Liz","Ch?n video Multiple Choice, Overview ho?c How to Put Examples in Your Essay t�y bu?i h?c.","https://www.youtube.com/@ieltsliz/videos"]
+  ["Đề mẫu IELTS Academic","Audio, đề và đáp án chính thức. Dùng đề chưa làm ở các mốc đo tiến độ.",sample],
+  ["Thang điểm IELTS","Tra điểm Listening /40, cách tính Overall và tiêu chí chấm từng kỹ năng.",scoring],
+  ["Writing Band Descriptors","Đối chiếu bài viết với bốn tiêu chí chấm chính thức của IELTS.",rubric],
+  ["Listening Tips · IELTS Liz","Video tiếng Anh về quy tắc làm bài Listening, giới hạn số từ và cách chuẩn bị.",listenVideo],
+  ["Bar Chart · IELTS Liz","Video tiếng Anh hướng dẫn phân tích và trình bày số liệu Task 1.",writingVideo],
+  ["Video học theo kỹ năng · IELTS Liz","Chọn video Multiple Choice, Overview hoặc How to Put Examples in Your Essay tùy buổi học.","https://www.youtube.com/@ieltsliz/videos"]
 ];
 const audioTopics = [
   ["study skills","library","notes"],["workplace coaching","training centre","feedback"],["cycling safety","station","helmets"],
@@ -175,7 +175,7 @@ function listening(index) {
       choices("Who initially favours interviews?","Maya","Alex","Sam"),choices("Who wants data to compare groups?","Alex","Maya","Sam"),choices("Who suggests combining methods?","Sam","Alex","Maya"));
     case 4: return script(
       `Today I will talk about ${topic}. First, a distinction: participation is about being present, whereas engagement involves taking an active role. In our pilot study at the ${place}, we measured engagement through observations, rather than by counting tickets. One limitation was the small sample. We therefore repeated the study in two additional locations to compare the results.`,
-      blank("Engagement was measured through .","observations"),blank("One limitation was the small .","sample"),blank("The study was repeated in how many additional locations? (number only)","2"));
+      blank("Engagement was measured through …","observations"),blank("One limitation was the small …","sample"),blank("The study was repeated in how many additional locations? (number only)","2"));
     case 5: return script(
       `The ${topic} event sold ${number} places at first, but not everyone attended. The final total was ${number-3}. The speakers came in person apart from the final guest, who joined by video. The organisers expected the discussion to be the most popular activity. However, feedback suggested that the practical workshop was the highlight.`,
       blank("Final attendance (number only)",String(number-3)),blank("How did the final guest join?","video"),choices("Which activity received the best feedback?","The practical workshop","The discussion","The opening talk"));
@@ -190,75 +190,75 @@ function writing(index) {
   const current = weeks[week];
   if (day === 1 || day === 3) {
     const factor = (week * 3 + day) % 11;
-    return {task:1, words:150, minutes:20, prompt:`The table shows attendance at three community programmes focused on ${current.theme.toLowerCase()} in 2015, 2020 and 2025. Summarise the main features and make comparisons where relevant.`, guide:day===1?"Ch?n hai xu hu?ng n?i b?t cho overview. Chia ph?n th�n theo nh�m bi?n d?ng.":"So s�nh c�c chuong tr�nh trong c�ng nam v� qua th?i gian. D�ng s? li?u d? minh h?a t?i thi?u ba so s�nh.", table:[["Programme A",35+factor,51+factor,64+factor],["Programme B",58+factor,47+factor,39+factor],["Programme C",20+factor,36+factor,36+factor]]};
+    return {task:1, words:150, minutes:20, prompt:`The table shows attendance at three community programmes focused on ${current.theme.toLowerCase()} in 2015, 2020 and 2025. Summarise the main features and make comparisons where relevant.`, guide:day===1?"Chọn hai xu hướng nổi bật cho overview. Chia phần thân theo nhóm biến động.":"So sánh các chương trình trong cùng năm và qua thời gian. Dùng số liệu để minh họa tối thiểu ba so sánh.", table:[["Programme A",35+factor,51+factor,64+factor],["Programme B",58+factor,47+factor,39+factor],["Programme C",20+factor,36+factor,36+factor]]};
   }
   const tasks = [
-    ["To what extent do you agree or disagree?","Vi?t thesis th? hi?n m?c d? d?ng y. N�u hai lu?n di?m h? tr? v� ch?n m?t lu?n di?m d? tri?n khai."],
-    ["Discuss both views and give your own opinion.","X�c d?nh hai quan di?m: ?ng h? v� ph?n d?i m?nh d?. Ph�t tri?n m?i b�n b?ng ly do v� v� d? c? th?."],
-    ["Do the advantages of this policy outweigh the disadvantages?","So s�nh hai m?t b?ng c�ng m?t ti�u ch�, v� d? ph?m vi ?nh hu?ng ho?c m?c d? d�i h?n."]
+    ["To what extent do you agree or disagree?","Viết thesis thể hiện mức độ đồng ý. Nêu hai luận điểm hỗ trợ và chọn một luận điểm để triển khai."],
+    ["Discuss both views and give your own opinion.","Xác định hai quan điểm: ủng hộ và phản đối mệnh đề. Phát triển mỗi bên bằng lý do và ví dụ cụ thể."],
+    ["Do the advantages of this policy outweigh the disadvantages?","So sánh hai mặt bằng cùng một tiêu chí, ví dụ phạm vi ảnh hưởng hoặc mức độ dài hạn."]
   ];
   const [question, guide] = tasks[day === 2 ? 1 : day === 4 ? 2 : 0];
   const statement = current.issues[day === 2 ? 1 : day === 4 ? 2 : 0];
   const full = day === 4 || day === 6 || week >= 7;
   return {task:2, words:full?250:0, minutes:full?40:20,
-    prompt:day===5?"M? l?i b�i Task 2 h�m qua v� vi?t l?i do?n y?u nh?t. "+current.issues[2]:`${statement} ${day===2?"Some people support this view, while others disagree. ":""}${question}`,
-    guide:day===5?"So s�nh b?n cu v� b?n m?i. Ghi ro m?t di?m du?c c?i thi?n ? m?ch l?p lu?n v� m?t di?m ? ng�n ng?.":day===6?"M? b�i da vi?t g?n nh?t d? t? r� theo b?n ti�u ch�, ho?c vi?t m?t b�i m?i trong 40 ph�t.":guide};
+    prompt:day===5?"Mở lại bài Task 2 hôm qua và viết lại đoạn yếu nhất. "+current.issues[2]:`${statement} ${day===2?"Some people support this view, while others disagree. ":""}${question}`,
+    guide:day===5?"So sánh bản cũ và bản mới. Ghi rõ một điểm được cải thiện ở mạch lập luận và một điểm ở ngôn ngữ.":day===6?"Mở bài đã viết gần nhất để tự rà theo bốn tiêu chí, hoặc viết một bài mới trong 40 phút.":guide};
 }
 const computerMocks = [
   {
-    "title": "Note Completion � Second-hand furniture",
+    "title": "Note Completion · Second-hand furniture",
     "skill": "listening",
-    "source": "IELTS � Part 1",
+    "source": "IELTS · Part 1",
     "question": "https://ielts.inspera.com/player/?assessmentRunId=189696078&context=exam",
     "answer": "https://ielts.org/cdn/computer-delivered-sample-tests-listening/ielts-listening-computer-delivered-note-completion-answer-key.pdf",
     "transcript": "https://ielts.org/cdn/computer-delivered-sample-tests-listening/ielts-listening-computer-delivered-note-completion-transcript.pdf"
   },
   {
-    "title": "Multiple Choice � Judy's research",
+    "title": "Multiple Choice · Judy’s research",
     "skill": "listening",
-    "source": "IELTS � Part 3",
+    "source": "IELTS · Part 3",
     "question": "https://ielts.inspera.com/player/?assessmentRunId=189697549&context=exam",
     "answer": "https://ielts.org/cdn/computer-delivered-sample-tests-listening/ielts-listening-computer-delivered-multiple-choice-one-answer-answer-key.pdf",
     "transcript": "https://ielts.org/cdn/computer-delivered-sample-tests-listening/ielts-listening-computer-delivered-multiple-choice-one-answer-transcript.pdf"
   },
   {
-    "title": "Table Completion � Learner persistence",
+    "title": "Table Completion · Learner persistence",
     "skill": "listening",
-    "source": "IELTS � Part 4",
+    "source": "IELTS · Part 4",
     "question": "https://ielts.inspera.com/player/?assessmentRunId=189652254&context=exam",
     "answer": "https://ielts.org/cdn/computer-delivered-sample-tests-listening/ielts-listening-computer-delivered-table-completion-answer-key.pdf",
     "transcript": "https://ielts.org/cdn/computer-delivered-sample-tests-listening/ielts-listening-computer-delivered-table-completion-transcript.pdf"
   },
   {
-    "title": "Listening Practise Test 1 � Th�ng 3/2026",
+    "title": "Listening Practise Test 1 · Tháng 3/2026",
     "skill": "listening",
-    "source": "IELTS Online Tests � 40 c�u",
+    "source": "IELTS Online Tests · 40 câu",
     "question": "https://ieltsonlinetests.com/collection/ielts-mock-test-2026-march",
     "answer": "https://ieltsonlinetests.com/ielts-mock-test-2026-march-listening-practise-test-1/solution"
   },
   {
-    "title": "Listening Practice Test 1 � Th�ng 8/2025",
+    "title": "Listening Practice Test 1 · Tháng 8/2025",
     "skill": "listening",
-    "source": "IELTS Online Tests � 40 c�u",
+    "source": "IELTS Online Tests · 40 câu",
     "question": "https://ieltsonlinetests.com/collection/ielts-mock-test-2025-august",
     "answer": "https://ieltsonlinetests.com/ielts-mock-test-2025-august-listening-practice-test-1/solution"
   },
   {
     "title": "Academic Writing Task 1",
     "skill": "writing",
-    "source": "IELTS � 20 ph�t",
+    "source": "IELTS · 20 phút",
     "question": "https://ielts.inspera.com/player/?assessmentRunId=205993150&context=exam",
     "answer": "https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf"
   },
   {
     "title": "Academic Writing Task 2",
     "skill": "writing",
-    "source": "IELTS � 40 ph�t",
+    "source": "IELTS · 40 phút",
     "question": "https://ielts.inspera.com/player/?assessmentRunId=189733431&context=exam",
     "answer": "https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf"
   },
   {
-    "title": "True / False / Not Given � Marie Curie",
+    "title": "True / False / Not Given · Marie Curie",
     "skill": "reading",
     "source": "IELTS Academic",
     "question": "https://ielts.inspera.com/player/?assessmentRunId=189698592&context=exam",
@@ -286,7 +286,7 @@ const dialog = $("practice");
 let timer;
 function save() {
   try { localStorage.setItem(key, JSON.stringify(state)); }
-  catch { if (!storageWarning) alert("Tr�nh duy?t chua luu du?c d? li?u. B�i l�m hi?n v?n m? trong phi�n n�y."); storageWarning = true; }
+  catch { if (!storageWarning) alert("Trình duyệt chưa lưu được dữ liệu. Bài làm hiện vẫn mở trong phiên này."); storageWarning = true; }
 }
 function todayISO() {
   return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Ho_Chi_Minh", year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
@@ -300,56 +300,56 @@ const current = () => state.days[selected] ??= {};
 const completed = i => (i<2 && record(i).diagnostic) || ["listening","writing","other"].every(skill => record(i)[skill]);
 const doneCount = (first=0,count=84) => Array.from({length:count},(_,j)=>first+j).filter(completed).length;
 const weekOf = () => Math.floor(selected/7);
-const bar = (n,total) => `<div class="progressbar" role="progressbar" aria-label="Ti?n d? ho�n th�nh" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="${total}"><span style="width:${n/total*100}%"></span></div>`;
+const bar = (n,total) => `<div class="progressbar" role="progressbar" aria-label="Tiến độ hoàn thành" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="${total}"><span style="width:${n/total*100}%"></span></div>`;
 const checkpoint = w => w===0?1:w<4?4:w<8?8:12;
 function tile(kind, label, title, duration, description) {
   const done = record(selected)[kind];
-  return `<article class="surface tile"><span class="icon ${kind}"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[kind]}</svg></span><div><p class="skill ${kind}">${label} � ${duration} ph�t${done?" � Da xong":""}</p><h3>${title}</h3><p class="small muted">${description}</p></div><button class="btn ${done?"btn-outline":""}" data-task="${kind}">${done?"Xem l?i":"M? b�i"}</button></article>`;
+  return `<article class="surface tile"><span class="icon ${kind}"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[kind]}</svg></span><div><p class="skill ${kind}">${label} · ${duration} phút${done?" · Đã xong":""}</p><h3>${title}</h3><p class="small muted">${description}</p></div><button class="btn ${done?"btn-outline":""}" data-task="${kind}">${done?"Xem lại":"Mở bài"}</button></article>`;
 }
 const examCheckpoints = {
-  1:["British Council � Familiarisation Test","https://www.britishcouncil.vn/en/exam/ielts/prepare/ielts-computer-familiarisation-test","Ch?n Academic. L�m Listening v� ghi s? c�u d�ng. N?u c� th�m th?i gian, l�m c? Reading v� Writing d? l?y m?c d?u v�o."],
-  4:["IELTS Ready � Full Mock 1","https://takeielts.britishcouncil.org/prepare/ielts-ready","Dang nh?p, m? full mock th? nh?t. L�m Listening d? 40 c�u v� go c? hai Writing tasks. N?u da d�ng d? n�y, ch?n d? chua m?."],
-  8:["IELTS Ready � Full Mock 2","https://takeielts.britishcouncil.org/prepare/ielts-ready","M? full mock th? hai. L�m Listening v� Writing li?n m?ch. D�nh 20 ph�t cho Task 1 v� 40 ph�t cho Task 2."],
-  12:["IELTS Online Tests � Full Test m?i","https://ieltsonlinetests.com/ielts-exam-library","L?c Academic, ch?n m?t th�ng ch? chua luy?n. L�m Listening, Reading v� Writing li�n ti?p. Sau khi n?p, m? k?t qu? v� b�i m?u n?u c�."]
+  1:["British Council · Familiarisation Test","https://www.britishcouncil.vn/en/exam/ielts/prepare/ielts-computer-familiarisation-test","Chọn Academic. Làm Listening và ghi số câu đúng. Nếu có thêm thời gian, làm cả Reading và Writing để lấy mốc đầu vào."],
+  4:["IELTS Ready · Full Mock 1","https://takeielts.britishcouncil.org/prepare/ielts-ready","Đăng nhập, mở full mock thứ nhất. Làm Listening đủ 40 câu và gõ cả hai Writing tasks. Nếu đã dùng đề này, chọn đề chưa mở."],
+  8:["IELTS Ready · Full Mock 2","https://takeielts.britishcouncil.org/prepare/ielts-ready","Mở full mock thứ hai. Làm Listening và Writing liền mạch. Dành 20 phút cho Task 1 và 40 phút cho Task 2."],
+  12:["IELTS Online Tests · Full Test mới","https://ieltsonlinetests.com/ielts-exam-library","Lọc Academic, chọn một tháng chị chưa luyện. Làm Listening, Reading và Writing liên tiếp. Sau khi nộp, mở kết quả và bài mẫu nếu có."]
 };
 const listeningFocus={
-  sound:["Kh�ng b?t du?c �m ho?c c?m t?","Ch?n 3 do?n ng?n ? c�u sai. Nghe v� ch�p tru?c, m? transcript d? d?i chi?u, r?i nghe l?i v� d?c theo.",0],
-  trap:["M?c b?y d?i d�p �n","G?ch t? b�o hi?u d?i y, ghi l?a ch?n ban d?u v� d�p �n cu?i c�ng. L�m l?i do?n nghe r?i gi?i th�ch v� sao phuong �n nhi?u sai.",1],
-  paraphrase:["Kh�ng nh?n ra paraphrase","Gh�p 3 c?m trong c�u h?i v?i c�ch di?n d?t tuong ?ng trong transcript. Nghe l?i d? x�c d?nh th?i di?m m?i c?m xu?t hi?n.",1],
-  form:["Sai ch�nh t?, s? nhi?u ho?c gi?i h?n t?","Ghi d?ng t? d? do�n, d?c gi?i h?n t?, sau d� nghe v� go ch�nh x�c 5 d�p �n. R� s? �t, s? nhi?u v� ch�nh t? tru?c khi ch?m.",0],
-  pace:["M?t v? tr� ho?c kh�ng theo k?p","Xem tru?c t? kh�a ? 3 c�u k? ti?p. N?u l? m?t c�u, chuy?n ngay sang c�u sau. Sau b�i, d�nh d?u noi da b?t l?i du?c nh?p.",2]
+  sound:["Không bắt được âm hoặc cụm từ","Chọn 3 đoạn ngắn ở câu sai. Nghe và chép trước, mở transcript để đối chiếu, rồi nghe lại và đọc theo.",0],
+  trap:["Mắc bẫy đổi đáp án","Gạch từ báo hiệu đổi ý, ghi lựa chọn ban đầu và đáp án cuối cùng. Làm lại đoạn nghe rồi giải thích vì sao phương án nhiễu sai.",1],
+  paraphrase:["Không nhận ra paraphrase","Ghép 3 cụm trong câu hỏi với cách diễn đạt tương ứng trong transcript. Nghe lại để xác định thời điểm mỗi cụm xuất hiện.",1],
+  form:["Sai chính tả, số nhiều hoặc giới hạn từ","Ghi dạng từ dự đoán, đọc giới hạn từ, sau đó nghe và gõ chính xác 5 đáp án. Rà số ít, số nhiều và chính tả trước khi chấm.",0],
+  pace:["Mất vị trí hoặc không theo kịp","Xem trước từ khóa ở 3 câu kế tiếp. Nếu lỡ một câu, chuyển ngay sang câu sau. Sau bài, đánh dấu nơi đã bắt lại được nhịp.",2]
 };
 const writingFocus={
-  task:["Tr? l?i d? ho?c ph�t tri?n y","D?i chi?u t?ng y�u c?u c?a d? v?i t?ng do?n. Ch?n m?t y m?ng v� vi?t l?i theo tr�nh t? lu?n di?m, gi?i th�ch, v� d?."],
-  coherence:["B? c?c v� li�n k?t","Ghi m?t c�u t�m t?t cho t?ng do?n. D?i th? t? c�u n?u c?n v� d�ng t? n?i ? ch? quan h? gi?a hai y chua ro."],
-  vocabulary:["T? v?ng v� collocation","Khoanh 3 c�ch d�ng t? c�n gu?ng. Tra c�ch k?t h?p t? v� vi?t l?i c? c�u theo ng? c?nh."],
-  grammar:["Ng? ph�p v� d? ch�nh x�c","Ch?n m?t l?i ng? ph�p hay l?p l?i. S?a 3 c�u c� c�ng l?i, r?i r� l?i d� trong b�i m?i."],
-  overview:["Task 1 thi?u overview ro","Ch?n hai d?c di?m n?i b?t t? bi?u d?. Vi?t overview, r?i ki?m tra m?i nh�m s? li?u b�n du?i c� minh h?a cho nh?n d?nh n�o."]
+  task:["Trả lời đề hoặc phát triển ý","Đối chiếu từng yêu cầu của đề với từng đoạn. Chọn một ý mỏng và viết lại theo trình tự luận điểm, giải thích, ví dụ."],
+  coherence:["Bố cục và liên kết","Ghi một câu tóm tắt cho từng đoạn. Đổi thứ tự câu nếu cần và dùng từ nối ở chỗ quan hệ giữa hai ý chưa rõ."],
+  vocabulary:["Từ vựng và collocation","Khoanh 3 cách dùng từ còn gượng. Tra cách kết hợp từ và viết lại cả câu theo ngữ cảnh."],
+  grammar:["Ngữ pháp và độ chính xác","Chọn một lỗi ngữ pháp hay lặp lại. Sửa 3 câu có cùng lỗi, rồi rà lỗi đó trong bài mới."],
+  overview:["Task 1 thiếu overview rõ","Chọn hai đặc điểm nổi bật từ biểu đồ. Viết overview, rồi kiểm tra mỗi nhóm số liệu bên dưới có minh họa cho nhận định nào."]
 };
 function diagnosticDay(index){
   const first=index===0;
-  const name=first?"Listening & Reading tr�n m�y":"Writing & Speaking ch?n do�n";
-  const guide=first?"D�ng b? Academic chua xem. L�m m?t lu?t Listening d? 40 c�u v� Reading trong 60 ph�t. Gi? d?ng h? ch?y, nh?p d�p �n tr�n m�y v� ghi l?i di?m sau khi n?p.":"Go d? Task 1 v� Task 2 trong 60 ph�t (g?i y 20 + 40). Sau d� thu �m m?t Speaking mock Part 1-3 kho?ng 11-14 ph�t. N?u c� ngu?i ch?m, xin di?m t?ng k? nang v� nh?n x�t Writing theo b?n ti�u ch�. C� th? nh?p di?m sau.";
+  const name=first?"Listening & Reading trên máy":"Writing & Speaking chẩn đoán";
+  const guide=first?"Dùng bộ Academic chưa xem. Làm một lượt Listening đủ 40 câu và Reading trong 60 phút. Giữ đồng hồ chạy, nhập đáp án trên máy và ghi lại điểm sau khi nộp.":"Gõ đủ Task 1 và Task 2 trong 60 phút (gợi ý 20 + 40). Sau đó thu âm một Speaking mock Part 1–3 khoảng 11–14 phút. Nếu có người chấm, xin điểm từng kỹ năng và nhận xét Writing theo bốn tiêu chí. Có thể nhập điểm sau.";
   const provider="https://www.britishcouncil.vn/en/exam/ielts/prepare/ielts-computer-familiarisation-test";
   const ready="https://takeielts.britishcouncil.org/prepare/ielts-ready";
-  return `<section class="hero"><div><p class="eyebrow">Bu?i ${index+1} � Ch?n do�n d?u v�o</p><h1>${name}</h1><p>${guide}</p><a class="btn btn-lime" href="#progress">Ghi di?m d?u v�o</a></div><div class="bandcard"><small>M?c ti�u Overall</small><div class="bands"><b>8.0</b></div><small>6.5 l� u?c lu?ng ban d?u</small></div></section>
-  <div class="grid"><section class="surface"><h2>D? Academic chua xem</h2><p class="muted">Ch? m? d�p �n sau khi l�m xong. N?u da xem b? Familiarisation, ch?n m?t full mock m?i trong IELTS Ready.</p><div class="mock-links">${external(provider,"M? British Council Academic")}${external(ready,"Ch?n full mock m?i")}${first?"":external(rubric,"Rubric Writing")}</div><p class="muted" style="margin-top:14px">${first?"Ghi s? c�u Listening d�ng /40 v� band Reading. Khi ch?a, ch?n hai nh�m l?i nghe xu?t hi?n nhi?u nh?t.":"Luu b�i Writing v� b?n thu Speaking. Ch?n m?t di?m ngh?n Writing trong Ti?n d? d? b�i luy?n h?ng tu?n b�m v�o l?i d�."}</p><div class="mock-links"><button class="btn" data-diagnostic>${record(index).diagnostic?"B? d�nh d?u ho�n th�nh":"D�nh d?u ho�n th�nh"}</button><button class="btn btn-outline" data-day="${index+1}">Bu?i ti?p theo</button></div></section>
-  <aside class="surface"><h3>Ch?n do�n trong hai bu?i</h3><div class="mock-links"><button class="btn btn-outline" data-day="0">Bu?i 1</button><button class="btn btn-outline" data-day="1">Bu?i 2</button></div><p class="muted small" style="margin-top:12px">Ho�n th�nh ${doneCount()}/84 bu?i</p><a class="btn btn-outline" href="#roadmap">Xem l? tr�nh</a></aside></div>`;
+  return `<section class="hero"><div><p class="eyebrow">Buổi ${index+1} · Chẩn đoán đầu vào</p><h1>${name}</h1><p>${guide}</p><a class="btn btn-lime" href="#progress">Ghi điểm đầu vào</a></div><div class="bandcard"><small>Mục tiêu Overall</small><div class="bands"><b>8.0</b></div><small>6.5 là ước lượng ban đầu</small></div></section>
+  <div class="grid"><section class="surface"><h2>Đề Academic chưa xem</h2><p class="muted">Chỉ mở đáp án sau khi làm xong. Nếu đã xem bộ Familiarisation, chọn một full mock mới trong IELTS Ready.</p><div class="mock-links">${external(provider,"Mở British Council Academic")}${external(ready,"Chọn full mock mới")}${first?"":external(rubric,"Rubric Writing")}</div><p class="muted" style="margin-top:14px">${first?"Ghi số câu Listening đúng /40 và band Reading. Khi chữa, chọn hai nhóm lỗi nghe xuất hiện nhiều nhất.":"Lưu bài Writing và bản thu Speaking. Chọn một điểm nghẽn Writing trong Tiến độ để bài luyện hằng tuần bám vào lỗi đó."}</p><div class="mock-links"><button class="btn" data-diagnostic>${record(index).diagnostic?"Bỏ đánh dấu hoàn thành":"Đánh dấu hoàn thành"}</button><button class="btn btn-outline" data-day="${index+1}">Buổi tiếp theo</button></div></section>
+  <aside class="surface"><h3>Chẩn đoán trong hai buổi</h3><div class="mock-links"><button class="btn btn-outline" data-day="0">Buổi 1</button><button class="btn btn-outline" data-day="1">Buổi 2</button></div><p class="muted small" style="margin-top:12px">Hoàn thành ${doneCount()}/84 buổi</p><a class="btn btn-outline" href="#roadmap">Xem lộ trình</a></aside></div>`;
 }
 function focusForm(){
   function field(name,title,options){
-    return `<label class="field">${title}<select name="${name}"><option value="">Chua ch?n</option>${Object.entries(options).map(([id,[label]])=>`<option value="${id}" ${state.focus?.[name]===id?"selected":""}>${label}</option>`).join("")}</select></label>`;
+    return `<label class="field">${title}<select name="${name}"><option value="">Chưa chọn</option>${Object.entries(options).map(([id,[label]])=>`<option value="${id}" ${state.focus?.[name]===id?"selected":""}>${label}</option>`).join("")}</select></label>`;
   }
-  return `<form class="surface checkpoint" id="focus-form" style="margin-top:14px"><h2>Tr?ng t�m sau ch?n do�n</h2><p class="muted">D�ng l?i t? d? g?n nh?t. C?p nh?t khi m?t l?i gi?m ho?c l?i kh�c xu?t hi?n thu?ng xuy�n hon.</p><div class="fields">${field("first","Listening � L?i thu?ng g?p nh?t",listeningFocus)}${field("second","Listening � L?i th? hai",listeningFocus)}${field("writing","Writing � Di?m ngh?n",writingFocus)}</div><div class="mock-links"><button class="btn">Luu tr?ng t�m</button><span class="small form-result" role="status"></span></div></form>`;
+  return `<form class="surface checkpoint" id="focus-form" style="margin-top:14px"><h2>Trọng tâm sau chẩn đoán</h2><p class="muted">Dùng lỗi từ đề gần nhất. Cập nhật khi một lỗi giảm hoặc lỗi khác xuất hiện thường xuyên hơn.</p><div class="fields">${field("first","Listening · Lỗi thường gặp nhất",listeningFocus)}${field("second","Listening · Lỗi thứ hai",listeningFocus)}${field("writing","Writing · Điểm nghẽn",writingFocus)}</div><div class="mock-links"><button class="btn">Lưu trọng tâm</button><span class="small form-result" role="status"></span></div></form>`;
 }
 function focusCard(){
   const day=selected%7;
   const selectedFocus=state.focus||{};
   if(![0,2,4].includes(day)) return "";
   const item=day===4?writingFocus[selectedFocus.writing]:listeningFocus[day===0?selectedFocus.first:selectedFocus.second];
-  if(!item) return `<section class="surface checkpoint" style="margin-top:14px"><h3>Ch?n l?i c?n s?a t? d? m?i nh?t</h3><a class="btn btn-outline" href="#progress">D?t tr?ng t�m luy?n</a></section>`;
+  if(!item) return `<section class="surface checkpoint" style="margin-top:14px"><h3>Chọn lỗi cần sửa từ đề mới nhất</h3><a class="btn btn-outline" href="#progress">Đặt trọng tâm luyện</a></section>`;
   const sampleItem=computerMocks[day===4?(selectedFocus.writing==="overview"?5:6):item[2]];
-  return `<section class="surface checkpoint" style="margin-top:14px"><p class="eyebrow">${day===4?"Writing":"Listening"} � Luy?n theo l?i da ch?n</p><h3>${item[0]}</h3><p>${item[1]}</p><p class="small muted">Xem m?u tru?c, sau d� �p d?ng v�o c�u ho?c b�i m?i.</p><div class="mock-links">${external(sampleItem.answer,day===4?"Xem b�i m?u v� nh?n x�t":"Xem d�p �n")}${sampleItem.transcript?external(sampleItem.transcript,"M? transcript"):""}${external(sampleItem.question,"M? d? tr�n m�y")}<a class="btn btn-outline" href="#progress">D?i tr?ng t�m</a></div></section>`;
+  return `<section class="surface checkpoint" style="margin-top:14px"><p class="eyebrow">${day===4?"Writing":"Listening"} · Luyện theo lỗi đã chọn</p><h3>${item[0]}</h3><p>${item[1]}</p><p class="small muted">Xem mẫu trước, sau đó áp dụng vào câu hoặc bài mới.</p><div class="mock-links">${external(sampleItem.answer,day===4?"Xem bài mẫu và nhận xét":"Xem đáp án")}${sampleItem.transcript?external(sampleItem.transcript,"Mở transcript"):""}${external(sampleItem.question,"Mở đề trên máy")}<a class="btn btn-outline" href="#progress">Đổi trọng tâm</a></div></section>`;
 }
 
 function assignedMock(index) {
@@ -357,11 +357,11 @@ function assignedMock(index) {
   const day = index%7;
   const checkpoints = examCheckpoints[week+1];
   if(day===6&&checkpoints&&week>0) return {checkpoint:checkpoints};
-  if(day===0) return {item:computerMocks[[0,0,1,2,1,1,2,2,0,1,2,1][week]],guide:"Xem d�p �n r?i d?c transcript. T�m ba t? ho?c c?m b�o hi?u d�p �n, d�ng t�i li?u v� l�m l?i v?i audio."};
-  if(day===1) return {item:computerMocks[5],guide:"D?c b�i m?u Task 1 v� nh?n x�t. Ghi l?i hai d?c di?m l�m n�n overview, sau d� d�ng m?u v� t? go b�i trong 20 ph�t."};
-  if(day===3&&week===0) return {item:computerMocks[7],guide:"D?c d�p �n v� t�m c�u trong b�i d?c ch?ng minh m?i l?a ch?n. D�ng d�p �n r?i l�m l?i tr�n m�y."};
-  if(day===4) return {item:computerMocks[6],guide:"D?c nh?n x�t Task 2 v� r�t ra d�n y. D�ng m?u r?i go b�i trong 40 ph�t. Khi �n l?i, ch? m? nh?n x�t d? ch?n k? nang c?n s?a v� �p d?ng sang d? kh�c."};
-  if(day===6&&[1,2].includes(week)) return {item:computerMocks[week===1?3:4],guide:"M? d�p �n c?a d�ng Test 1. Xem m?t ph?n, t�m d?u hi?u trong audio, sau d� d�ng d�p �n v� l�m tr�n m�y. Ghi ly do sai c?a ba c�u."};
+  if(day===0) return {item:computerMocks[[0,0,1,2,1,1,2,2,0,1,2,1][week]],guide:"Xem đáp án rồi đọc transcript. Tìm ba từ hoặc cụm báo hiệu đáp án, đóng tài liệu và làm lại với audio."};
+  if(day===1) return {item:computerMocks[5],guide:"Đọc bài mẫu Task 1 và nhận xét. Ghi lại hai đặc điểm làm nên overview, sau đó đóng mẫu và tự gõ bài trong 20 phút."};
+  if(day===3&&week===0) return {item:computerMocks[7],guide:"Đọc đáp án và tìm câu trong bài đọc chứng minh mỗi lựa chọn. Đóng đáp án rồi làm lại trên máy."};
+  if(day===4) return {item:computerMocks[6],guide:"Đọc nhận xét Task 2 và rút ra dàn ý. Đóng mẫu rồi gõ bài trong 40 phút. Khi ôn lại, chỉ mở nhận xét để chọn kỹ năng cần sửa và áp dụng sang đề khác."};
+  if(day===6&&[1,2].includes(week)) return {item:computerMocks[week===1?3:4],guide:"Mở đáp án của đúng Test 1. Xem một phần, tìm dấu hiệu trong audio, sau đó đóng đáp án và làm trên máy. Ghi lý do sai của ba câu."};
   if(day===6) return {bank:true};
   return null;
 }
@@ -371,59 +371,59 @@ function dailyMock(index) {
   let content;
   if(activity.checkpoint) {
     const [title,url,guide]=activity.checkpoint;
-    content=`<p class="eyebrow">Checkpoint � D? chua xem</p><h3>${title}</h3><p class="muted small">${guide} M? d�p �n ho?c b�i m?u sau khi l�m xong, r?i ghi k?t qu? ? Ti?n d?.</p><div class="mock-links">${external(url,"M? d? thi th?")}<a class="btn btn-outline" href="#progress">Ghi k?t qu?</a></div>`;
+    content=`<p class="eyebrow">Checkpoint · Đề chưa xem</p><h3>${title}</h3><p class="muted small">${guide} Mở đáp án hoặc bài mẫu sau khi làm xong, rồi ghi kết quả ở Tiến độ.</p><div class="mock-links">${external(url,"Mở đề thi thử")}<a class="btn btn-outline" href="#progress">Ghi kết quả</a></div>`;
   } else if(activity.bank) {
-    content=`<p class="eyebrow">Listening � 40 c�u</p><h3>Ch?n m?t d? m�y t�nh m?i</h3><p class="muted small">Ch?n Listening v� ghi l?i t�n d?. Xem d�p �n qua m?c Solution c?a d�ng d? n?u c�, r?i d�ng l?i v� luy?n v?i audio.</p><div class="mock-links">${external("https://ieltsonlinetests.com/ielts-exam-library?search=&skill=listening&sort=&tab=","M? kho d? Listening")}<a class="btn btn-outline" href="#mocks">D? c� s?n link d�p �n</a></div>`;
+    content=`<p class="eyebrow">Listening · 40 câu</p><h3>Chọn một đề máy tính mới</h3><p class="muted small">Chọn Listening và ghi lại tên đề. Xem đáp án qua mục Solution của đúng đề nếu có, rồi đóng lại và luyện với audio.</p><div class="mock-links">${external("https://ieltsonlinetests.com/ielts-exam-library?search=&skill=listening&sort=&tab=","Mở kho đề Listening")}<a class="btn btn-outline" href="#mocks">Đề có sẵn link đáp án</a></div>`;
   } else {
     const {item,guide}=activity;
-    content=`<p class="eyebrow">${item.source} � Luy?n t? d�p �n</p><h3>${item.title}</h3><p class="muted small">${guide} ${item.source.startsWith("IELTS Online Tests")?"Trong b? d?, ch?n d�ng Practice Test 1  Listening.":""}</p><div class="mock-links">${external(item.answer,item.skill==="writing"?"D?c b�i m?u & nh?n x�t":"Xem d�p �n")}${item.transcript?external(item.transcript,"M? transcript"):""}<a class="btn" href="${esc(item.question)}" target="_blank" rel="noopener">L�m d? tr�n m�y</a></div>`;
+    content=`<p class="eyebrow">${item.source} · Luyện từ đáp án</p><h3>${item.title}</h3><p class="muted small">${guide} ${item.source.startsWith("IELTS Online Tests")?"Trong bộ đề, chọn đúng Practice Test 1 → Listening.":""}</p><div class="mock-links">${external(item.answer,item.skill==="writing"?"Đọc bài mẫu & nhận xét":"Xem đáp án")}${item.transcript?external(item.transcript,"Mở transcript"):""}<a class="btn" href="${esc(item.question)}" target="_blank" rel="noopener">Làm đề trên máy</a></div>`;
   }
-  return `<section class="surface checkpoint" style="margin-top:15px" aria-label="D? tr�n m�y trong bu?i h?c">${content}</section>`;
+  return `<section class="surface checkpoint" style="margin-top:15px" aria-label="Đề trên máy trong buổi học">${content}</section>`;
 }
 
 function daily() {
   if(selected<2) return diagnosticDay(selected);
   const w=weekOf(), week=weeks[w], d=days[selected%7], date=dateFor(selected), total=doneCount();
   const durations = selected % 7 === 6 ? [35,40,15] : [d[3]-writing(selected).minutes-15,writing(selected).minutes,15];
-  return `<section class="hero"><div><p class="eyebrow">IELTS Academic � L? tr�nh 12 tu?n</p><h1>Ch�o ch? Ng?c H�a</h1><p>M?i bu?i luy?n nghe c� m?c ti�u v� vi?t c� ch? d�ch. X�y n?n ti?ng Anh r?i tang d?n d? kh� v� �p l?c th?i gian.</p><button class="btn btn-lime" data-task="${["listening","writing","other"].find(k=>!record(selected)[k])||"listening"}">Ti?p t?c bu?i h?c</button> <a class="btn btn-lime" href="#mocks">Thi th? & d�p �n</a></div><div class="bandcard"><small>M?c ti�u Overall</small><div class="bands">6.5 <span></span> <b>8.0</b></div><small>M?c d?u v�o v� m?c ti�u</small></div></section>
-  <div class="grid"><section><div class="section-head"><div><p class="eyebrow">Bu?i ${selected+1} � Tu?n ${w+1}</p><h2>B�i h?c trong ng�y</h2></div><span class="tag">${format(date,{day:"numeric",month:"numeric"})} � ${d[3]} ph�t</span></div><div class="stack">
+  return `<section class="hero"><div><p class="eyebrow">IELTS Academic · Lộ trình 12 tuần</p><h1>Chào chị Ngọc Hòa</h1><p>Mỗi buổi luyện nghe có mục tiêu và viết có chủ đích. Xây nền tiếng Anh rồi tăng dần độ khó và áp lực thời gian.</p><button class="btn btn-lime" data-task="${["listening","writing","other"].find(k=>!record(selected)[k])||"listening"}">Tiếp tục buổi học</button> <a class="btn btn-lime" href="#mocks">Thi thử & đáp án</a></div><div class="bandcard"><small>Mục tiêu Overall</small><div class="bands">6.5 <span>→</span> <b>8.0</b></div><small>Mốc đầu vào và mục tiêu</small></div></section>
+  <div class="grid"><section><div class="section-head"><div><p class="eyebrow">Buổi ${selected+1} · Tuần ${w+1}</p><h2>Bài học trong ngày</h2></div><span class="tag">${format(date,{day:"numeric",month:"numeric"})} · ${d[3]} phút</span></div><div class="stack">
   ${tile("listening","Listening",d[0],durations[0],week.listen)}
-  ${tile("writing","Writing",d[1],durations[1],`Task ${writing(selected).task} � Ch? d? ${week.theme}`)}
-  ${tile("other",selected%7===2||selected%7===5?"Vocabulary":"Duy tr� k? nang",d[2],durations[2],`Th?c h�nh theo ch? d? ${week.theme}`)}
-  </div>${focusCard()}${dailyMock(selected)}</section><aside class="stack"><section class="surface"><div class="between"><h3>Ti?n d? h?c</h3><strong>${Math.round(total/84*100)}%</strong></div>${bar(total,84)}<p class="small muted">${total}/84 bu?i ho�n th�nh</p><a class="btn btn-outline" href="#progress">Xem di?m luy?n thi</a></section>
-  <section class="surface"><div class="between"><h3>Tu?n ${w+1}</h3><div><button class="btn btn-light" aria-label="Tu?n tru?c" data-week="${w-1}" ${w===0?"disabled":""}><</button> <button class="btn btn-light" aria-label="Tu?n sau" data-week="${w+1}" ${w===11?"disabled":""}>></button></div></div><p class="muted small">${week.title}</p><div class="daygrid">${Array.from({length:7},(_,i)=>{const day=w*7+i;return `<button class="day ${completed(day)?"done":""}" data-day="${day}" ${day===selected?'aria-current="date"':""} aria-label="Bu?i ${day+1}${completed(day)?", da ho�n th�nh":""}"><span>${format(dateFor(day),{weekday:"short"})}</span><b>${dateFor(day).getUTCDate()}</b></button>`}).join("")}</div><button class="btn btn-outline small" data-day="${scheduleIndex()}" style="margin-top:9px">V? h�m nay</button></section>
-  <section class="surface checkpoint"><p class="eyebrow">Checkpoint � Tu?n ${checkpoint(w)}</p><h3>${weeks[checkpoint(w)-1].title}</h3><p class="muted small">${weeks[checkpoint(w)-1].goal}</p><a class="btn btn-outline" href="#progress">Ghi k?t qu?</a></section></aside></div>`;
+  ${tile("writing","Writing",d[1],durations[1],`Task ${writing(selected).task} · Chủ đề ${week.theme}`)}
+  ${tile("other",selected%7===2||selected%7===5?"Vocabulary":"Duy trì kỹ năng",d[2],durations[2],`Thực hành theo chủ đề ${week.theme}`)}
+  </div>${focusCard()}${dailyMock(selected)}</section><aside class="stack"><section class="surface"><div class="between"><h3>Tiến độ học</h3><strong>${Math.round(total/84*100)}%</strong></div>${bar(total,84)}<p class="small muted">${total}/84 buổi hoàn thành</p><a class="btn btn-outline" href="#progress">Xem điểm luyện thi</a></section>
+  <section class="surface"><div class="between"><h3>Tuần ${w+1}</h3><div><button class="btn btn-light" aria-label="Tuần trước" data-week="${w-1}" ${w===0?"disabled":""}>‹</button> <button class="btn btn-light" aria-label="Tuần sau" data-week="${w+1}" ${w===11?"disabled":""}>›</button></div></div><p class="muted small">${week.title}</p><div class="daygrid">${Array.from({length:7},(_,i)=>{const day=w*7+i;return `<button class="day ${completed(day)?"done":""}" data-day="${day}" ${day===selected?'aria-current="date"':""} aria-label="Buổi ${day+1}${completed(day)?", đã hoàn thành":""}"><span>${format(dateFor(day),{weekday:"short"})}</span><b>${dateFor(day).getUTCDate()}</b></button>`}).join("")}</div><button class="btn btn-outline small" data-day="${scheduleIndex()}" style="margin-top:9px">Về hôm nay</button></section>
+  <section class="surface checkpoint"><p class="eyebrow">Checkpoint · Tuần ${checkpoint(w)}</p><h3>${weeks[checkpoint(w)-1].title}</h3><p class="muted small">${weeks[checkpoint(w)-1].goal}</p><a class="btn btn-outline" href="#progress">Ghi kết quả</a></section></aside></div>`;
 }
 const intro = (label,title,desc) => `<header class="subhead"><p class="eyebrow">${label}</p><h1>${title}</h1><p class="muted">${desc}</p></header>`;
 function roadmap() {
-  return intro("84 bu?i h?c","L? tr�nh 12 tu?n","Hai bu?i d?u do d?u v�o. Sau d�, luy?n theo l?i th?c t?. Tu?n 4, 8 v� 12 do l?i b?ng d? m?i.")+
-    `<div class="weeks">${weeks.map((w,i)=>`<article class="surface"><span class="tag">Tu?n ${i+1} � ${doneCount(i*7,7)}/7 bu?i</span><h3>${w.title}</h3><p class="muted small">${w.goal}</p><div><button class="btn btn-light" data-day="${i*7}">M? tu?n ${i+1}</button></div></article>`).join("")}</div>`;
+  return intro("84 buổi học","Lộ trình 12 tuần","Hai buổi đầu đo đầu vào. Sau đó, luyện theo lỗi thực tế. Tuần 4, 8 và 12 đo lại bằng đề mới.")+
+    `<div class="weeks">${weeks.map((w,i)=>`<article class="surface"><span class="tag">Tuần ${i+1} · ${doneCount(i*7,7)}/7 buổi</span><h3>${w.title}</h3><p class="muted small">${w.goal}</p><div><button class="btn btn-light" data-day="${i*7}">Mở tuần ${i+1}</button></div></article>`).join("")}</div>`;
 }
-const overall = m => ["l","r","w","s"].every(k=>m[k]!==""&&m[k]!=null) ? (Math.round((+m.l + +m.r + +m.w + +m.s)/2)/2).toFixed(1) : "-";
+const overall = m => ["l","r","w","s"].every(k=>m[k]!==""&&m[k]!=null) ? (Math.round((+m.l + +m.r + +m.w + +m.s)/2)/2).toFixed(1) : "—";
 function progress() {
   const labels = {raw:"Listening /40",l:"Listening band",r:"Reading band",w:"Writing band",s:"Speaking band"};
-  return intro("M?c do tu?n 1, 4, 8, 12","Ti?n d? & di?m luy?n thi","L�m d? m?i, ghi k?t qu? v� d?i chi?u v?i m?c d?u v�o. Listening band 8 thu?ng kho?ng 35/40, t�y d?.")+
-    `<section class="surface"><div class="between"><h2>${doneCount()}/84 bu?i ho�n th�nh</h2><label class="field">Ng�y b?t d?u <input id="start" type="date" value="${esc(state.start)}"></label></div>${bar(doneCount(),84)}<p class="muted small">Overall du?c t�nh t? b?n band ch? nh?p. Di?m Listening c?a b�i ng?n trong site du?c luu ri�ng theo t?ng bu?i.</p></section>
-    ${focusForm()}<div class="resources" style="margin-top:14px">${[1,4,8,12].map(w=>{const m=state.mocks[w]||{};return `<form class="surface mock" data-mock="${w}"><div class="between"><h3>Tu?n ${w}</h3><span class="tag">Overall <output>${overall(m)}</output></span></div><p class="muted small">${weeks[w-1].goal}</p><div class="fields">${Object.entries(labels).map(([k,label])=>`<label class="field">${label}<input type="number" min="0" max="${k==="raw"?40:9}" step="${k==="raw"?1:.5}" name="${k}" value="${esc(m[k])}"></label>`).join("")}</div><label class="field" style="margin-block:10px">L?i c?n s?a<input name="notes" value="${esc(m.notes)}" maxlength="250"></label><button class="btn">Luu k?t qu?</button> <span class="small form-result" role="status"></span></form>`}).join("")}</div>`;
+  return intro("Mốc đo tuần 1, 4, 8, 12","Tiến độ & điểm luyện thi","Làm đề mới, ghi kết quả và đối chiếu với mốc đầu vào. Listening band 8 thường khoảng 35/40, tùy đề.")+
+    `<section class="surface"><div class="between"><h2>${doneCount()}/84 buổi hoàn thành</h2><label class="field">Ngày bắt đầu <input id="start" type="date" value="${esc(state.start)}"></label></div>${bar(doneCount(),84)}<p class="muted small">Overall được tính từ bốn band chị nhập. Điểm Listening của bài ngắn trong site được lưu riêng theo từng buổi.</p></section>
+    ${focusForm()}<div class="resources" style="margin-top:14px">${[1,4,8,12].map(w=>{const m=state.mocks[w]||{};return `<form class="surface mock" data-mock="${w}"><div class="between"><h3>Tuần ${w}</h3><span class="tag">Overall <output>${overall(m)}</output></span></div><p class="muted small">${weeks[w-1].goal}</p><div class="fields">${Object.entries(labels).map(([k,label])=>`<label class="field">${label}<input type="number" min="0" max="${k==="raw"?40:9}" step="${k==="raw"?1:.5}" name="${k}" value="${esc(m[k])}"></label>`).join("")}</div><label class="field" style="margin-block:10px">Lỗi cần sửa<input name="notes" value="${esc(m.notes)}" maxlength="250"></label><button class="btn">Lưu kết quả</button> <span class="small form-result" role="status"></span></form>`}).join("")}</div>`;
 }
 function resourcePage() {
-  return intro("T? h?c mi?n ph�","T�i li?u luy?n thi","D�ng video d? h?c m?t k? nang c? th?, sau d� �p d?ng ngay v�o b�i trong ng�y.")+`<div class="resources">${resources.map(([t,d,u])=>`<article class="surface"><h3>${t}</h3><p class="muted">${d}</p>${external(u,"M? t�i li?u")}</article>`).join("")}</div>`;
+  return intro("Tự học miễn phí","Tài liệu luyện thi","Dùng video để học một kỹ năng cụ thể, sau đó áp dụng ngay vào bài trong ngày.")+`<div class="resources">${resources.map(([t,d,u])=>`<article class="surface"><h3>${t}</h3><p class="muted">${d}</p>${external(u,"Mở tài liệu")}</article>`).join("")}</div>`;
 }
 function mockPage() {
   const instructions = {
-    listening:"Xem d�p �n, t�m c�ch di?n d?t l?i v� b?y trong transcript, r?i d�ng d�p �n v� l�m l?i tr�n m�y v?i audio.",
-    writing:"D?c nh?n x�t gi�m kh?o tru?c. R�t ra d�n y v� c�ch tri?n khai, r?i d�ng b�i m?u v� t? go b�i c?a m�nh.",
-    reading:"T? d�p �n, l?n ngu?c v? c�u l�m b?ng ch?ng. Sau d� d�ng d�p �n v� l�m l?i tr�n m�y."
+    listening:"Xem đáp án, tìm cách diễn đạt lại và bẫy trong transcript, rồi đóng đáp án và làm lại trên máy với audio.",
+    writing:"Đọc nhận xét giám khảo trước. Rút ra dàn ý và cách triển khai, rồi đóng bài mẫu và tự gõ bài của mình.",
+    reading:"Từ đáp án, lần ngược về câu làm bằng chứng. Sau đó đóng đáp án và làm lại trên máy."
   };
   const labels = {listening:"Listening",writing:"Writing",reading:"Reading"};
   const cards = Object.keys(labels).map(skill=>`<section class="mock-group"><h2>${labels[skill]}</h2><p class="muted">${instructions[skill]}</p><div class="resources">${computerMocks.filter(item=>item.skill===skill).map(item=>`<article class="surface"><p class="eyebrow">${item.source}</p><h3>${item.title}</h3>
-    ${item.source.startsWith("IELTS Online Tests")?'<p class="muted small">M? m?c Listening c?a d�ng s? Practice Test trong t�n th?. Ch?n Simulation test mode n?u du?c h?i.</p>':""}
-    <div class="mock-links">${external(item.answer,skill==="writing"?"D?c b�i m?u & nh?n x�t":"Xem d�p �n")}${item.transcript?external(item.transcript,"M? transcript"):""}<a class="btn" href="${esc(item.question)}" target="_blank" rel="noopener">L�m d? tr�n m�y</a></div>
+    ${item.source.startsWith("IELTS Online Tests")?'<p class="muted small">Mở mục Listening của đúng số Practice Test trong tên thẻ. Chọn Simulation test mode nếu được hỏi.</p>':""}
+    <div class="mock-links">${external(item.answer,skill==="writing"?"Đọc bài mẫu & nhận xét":"Xem đáp án")}${item.transcript?external(item.transcript,"Mở transcript"):""}<a class="btn" href="${esc(item.question)}" target="_blank" rel="noopener">Làm đề trên máy</a></div>
     </article>`).join("")}</div></section>`).join("");
-  return intro("IELTS Academic � Thi tr�n m�y","Luy?n t? d�p �n d?n d?","M? d�p �n ho?c b�i m?u tru?c, ghi l?i v� sao d�p �n d�ng ho?c b�i vi?t du?c ch?m nhu v?y, r?i l�m d�ng d? tr�n m�y.")+
-    `<section class="surface checkpoint"><h3>D�ng d? m?i d? do ti?n d?</h3><p class="muted">? m?c tu?n 1, 4, 8 v� 12, ch?n m?t d? chua xem d�p �n, l�m c� b?m gi? r?i ghi k?t qu? trong Ti?n d?.</p><div class="mock-links">${external("https://www.britishcouncil.vn/en/exam/ielts/prepare/ielts-computer-familiarisation-test","D? m� ph?ng British Council")}${external("https://takeielts.britishcouncil.org/prepare/ielts-ready","IELTS Ready")}${external("https://ieltsonlinetests.com/ielts-exam-library","Kho d? IELTS Online Tests")}</div></section>
+  return intro("IELTS Academic · Thi trên máy","Luyện từ đáp án đến đề","Mở đáp án hoặc bài mẫu trước, ghi lại vì sao đáp án đúng hoặc bài viết được chấm như vậy, rồi làm đúng đề trên máy.")+
+    `<section class="surface checkpoint"><h3>Dùng đề mới để đo tiến độ</h3><p class="muted">Ở mốc tuần 1, 4, 8 và 12, chọn một đề chưa xem đáp án, làm có bấm giờ rồi ghi kết quả trong Tiến độ.</p><div class="mock-links">${external("https://www.britishcouncil.vn/en/exam/ielts/prepare/ielts-computer-familiarisation-test","Đề mô phỏng British Council")}${external("https://takeielts.britishcouncil.org/prepare/ielts-ready","IELTS Ready")}${external("https://ieltsonlinetests.com/ielts-exam-library","Kho đề IELTS Online Tests")}</div></section>
     ${cards}
-    <p class="muted small" style="margin-top:19px">N?u link m? tr?c ti?p d? IELTS tr? l?i, v�o <a href="${sample}" target="_blank" rel="noopener"><u>trang d? m?u IELTS Academic</u></a>, ch?n IELTS on computer v� m? d�ng t�n b�i.</p>`;
+    <p class="muted small" style="margin-top:19px">Nếu link mở trực tiếp đề IELTS trả lỗi, vào <a href="${sample}" target="_blank" rel="noopener"><u>trang đề mẫu IELTS Academic</u></a>, chọn IELTS on computer và mở đúng tên bài.</p>`;
 }
 
 const page = () => ["today","roadmap","progress","resources","mocks"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "today";
@@ -433,37 +433,37 @@ function render() {
   document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+route?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
 }
 function shell(title, html) {
-  $("modal").innerHTML=`<div class="between"><h2 id="modal-title">${title}</h2><button class="btn btn-outline" data-close>D�ng</button></div><p class="eyebrow">Bu?i ${selected+1} � ${weeks[weekOf()].theme}</p>${html}`;
+  $("modal").innerHTML=`<div class="between"><h2 id="modal-title">${title}</h2><button class="btn btn-outline" data-close>Đóng</button></div><p class="eyebrow">Buổi ${selected+1} · ${weeks[weekOf()].theme}</p>${html}`;
   if (!dialog.open) dialog.showModal();
 }
 function completion(skill) {
-  return `<button class="btn" data-finish="${skill}">${record(selected)[skill]?"B? d�nh d?u ho�n th�nh":"D�nh d?u ho�n th�nh"}</button>`;
+  return `<button class="btn" data-finish="${skill}">${record(selected)[skill]?"Bỏ đánh dấu hoàn thành":"Đánh dấu hoàn thành"}</button>`;
 }
 const normalization = s => String(s??"").trim().toLowerCase().replace(/^(a|an|the)\s+/,"").replace(/\s+/g," ").replace(/[.!?,]$/,"");
 function openListening() {
   const lesson = listening(selected), r=record(selected), day=selected%7, wk=weekOf();
-  shell(days[day][0],`<p class="muted">D?c c�u h?i tru?c. Nghe lu?t d?u v� tr? l?i, r?i m? transcript d? t�m ch? b? l?. V?i c�u di?n ch?, d�ng t?i da hai t?.</p>
-    <div class="actions"><button class="btn" id="play">Ph�t b�i nghe</button><button class="btn btn-outline" id="stop">D?ng</button><label class="field">T?c d? <select id="rate"><option value=".85">Ch?m � 0.85x</option><option value="1" selected>Chu?n � 1x</option><option value="1.15">Nhanh � 1.15x</option></select></label></div>
-    <p class="muted small" id="audio-status" role="status">Gi?ng d?c t?ng h?p. D�ng audio IELTS ch�nh th?c d? luy?n nhi?u gi?ng v� l�m d? d? 40 c�u.</p><p class="small"><button type="button" class="btn btn-light" data-mocks>M? d? Listening & d�p �n</button></p>
-    <form id="listening-form" class="stack">${lesson.questions.map((q,i)=>`<label class="field">${i+1}. ${q.question}${q.options?`<select name="a${i}" required><option value="">Ch?n d�p �n</option>${q.options.map(o=>`<option ${r.answers?.[i]===o?"selected":""}>${o}</option>`).join("")}</select>`:`<input name="a${i}" autocomplete="off" required value="${esc(r.answers?.[i])}">`}</label>`).join("")}
-    <div><button class="btn">Ch?m b�i</button></div><div id="listening-result" class="form-result" role="status">${r.score!=null?`K?t qu? da luu � ${r.score}/${lesson.questions.length}`:""}</div></form>
-    <details><summary>M? d�p �n & transcript tru?c</summary><ol lang="en">${lesson.questions.map(q=>`<li>${esc(q.answer)}</li>`).join("")}</ol><p class="prompt" lang="en">${lesson.transcript}</p></details>
-    <p class="muted small">${day===6?"L�m th�m m?t d? IELTS ch�nh th?c. Ghi s? c�u d�ng /40 v� ph�n lo?i l?i nghe �m, b?y, ch�nh t? ho?c m?t t?p trung.":`Sau khi ch?a, tua l?i v� ch�p nguy�n c�u ch?a d�p �n. Tr?ng t�m tu?n n�y l� ${weeks[wk].listen.toLowerCase()}.`}</p>
-    <div class="actions">${external(day===6?sample:listenVideo,day===6?"M? d? Listening ch�nh th?c":"Video Listening")}${completion("listening")}</div>`);
+  shell(days[day][0],`<p class="muted">Đọc câu hỏi trước. Nghe lượt đầu và trả lời, rồi mở transcript để tìm chỗ bị lỡ. Với câu điền chữ, dùng tối đa hai từ.</p>
+    <div class="actions"><button class="btn" id="play">Phát bài nghe</button><button class="btn btn-outline" id="stop">Dừng</button><label class="field">Tốc độ <select id="rate"><option value=".85">Chậm · 0.85×</option><option value="1" selected>Chuẩn · 1×</option><option value="1.15">Nhanh · 1.15×</option></select></label></div>
+    <p class="muted small" id="audio-status" role="status">Giọng đọc tổng hợp. Dùng audio IELTS chính thức để luyện nhiều giọng và làm đề đủ 40 câu.</p><p class="small"><button type="button" class="btn btn-light" data-mocks>Mở đề Listening & đáp án</button></p>
+    <form id="listening-form" class="stack">${lesson.questions.map((q,i)=>`<label class="field">${i+1}. ${q.question}${q.options?`<select name="a${i}" required><option value="">Chọn đáp án</option>${q.options.map(o=>`<option ${r.answers?.[i]===o?"selected":""}>${o}</option>`).join("")}</select>`:`<input name="a${i}" autocomplete="off" required value="${esc(r.answers?.[i])}">`}</label>`).join("")}
+    <div><button class="btn">Chấm bài</button></div><div id="listening-result" class="form-result" role="status">${r.score!=null?`Kết quả đã lưu · ${r.score}/${lesson.questions.length}`:""}</div></form>
+    <details><summary>Mở đáp án & transcript trước</summary><ol lang="en">${lesson.questions.map(q=>`<li>${esc(q.answer)}</li>`).join("")}</ol><p class="prompt" lang="en">${lesson.transcript}</p></details>
+    <p class="muted small">${day===6?"Làm thêm một đề IELTS chính thức. Ghi số câu đúng /40 và phân loại lỗi nghe âm, bẫy, chính tả hoặc mất tập trung.":`Sau khi chữa, tua lại và chép nguyên câu chứa đáp án. Trọng tâm tuần này là ${weeks[wk].listen.toLowerCase()}.`}</p>
+    <div class="actions">${external(day===6?sample:listenVideo,day===6?"Mở đề Listening chính thức":"Video Listening")}${completion("listening")}</div>`);
   $("play").onclick=()=>{
-    if (!("speechSynthesis" in window)) { $("audio-status").textContent="Thi?t b? chua h? tr? gi?ng d?c. Hay d�ng audio trong d? Listening ch�nh th?c."; return; }
+    if (!("speechSynthesis" in window)) { $("audio-status").textContent="Thiết bị chưa hỗ trợ giọng đọc. Hãy dùng audio trong đề Listening chính thức."; return; }
     speechSynthesis.cancel();
     const speech = new SpeechSynthesisUtterance(lesson.transcript);
     speech.lang=wk%2===0?"en-GB":"en-US";
     speech.rate=Number($("rate").value);
     const voice=speechSynthesis.getVoices().find(v=>v.lang.replace("_","-")===speech.lang);
     if(voice) speech.voice=voice;
-    speech.onend=()=>{if($("audio-status")) $("audio-status").textContent="Da ph�t xong.";};
-    speech.onerror=e=>{if($("audio-status")&&e.error!=="interrupted"&&e.error!=="canceled") $("audio-status").textContent="Gi?ng d?c chua kh? d?ng. Hay d�ng audio trong d? IELTS ch�nh th?c.";};
-    $("audio-status").textContent="Dang ph�t b�i nghe.";
+    speech.onend=()=>{if($("audio-status")) $("audio-status").textContent="Đã phát xong.";};
+    speech.onerror=e=>{if($("audio-status")&&e.error!=="interrupted"&&e.error!=="canceled") $("audio-status").textContent="Giọng đọc chưa khả dụng. Hãy dùng audio trong đề IELTS chính thức.";};
+    $("audio-status").textContent="Đang phát bài nghe…";
     speechSynthesis.speak(speech);
   };
-  $("stop").onclick=()=>{window.speechSynthesis?.cancel();$("audio-status").textContent="Da d?ng ph�t.";};
+  $("stop").onclick=()=>{window.speechSynthesis?.cancel();$("audio-status").textContent="Đã dừng phát.";};
   $("listening-form").onsubmit=e=>{
     e.preventDefault();
     const data=new FormData(e.currentTarget);
@@ -471,49 +471,49 @@ function openListening() {
     const correct=lesson.questions.map((q,i)=>normalization(q.answer)===normalization(answers[i]));
     const score=correct.filter(Boolean).length;
     current().answers=answers;current().score=score;save();
-    $("listening-result").innerHTML=`<p>${score}/${correct.length} c�u d�ng</p><ol>${lesson.questions.map((q,i)=>`<li>${correct[i]?"D�ng":"C?n s?a"} � ${esc(q.answer)}</li>`).join("")}</ol>`;
+    $("listening-result").innerHTML=`<p>${score}/${correct.length} câu đúng</p><ol>${lesson.questions.map((q,i)=>`<li>${correct[i]?"Đúng":"Cần sửa"} · ${esc(q.answer)}</li>`).join("")}</ol>`;
   };
 }
 const writingChecks = [
-  ["Task Achievement / Response","T�i da tr? l?i d? y�u c?u v� n�u overview ho?c quan di?m ro r�ng."],
-  ["Coherence & Cohesion","M?i do?n c� m?t y ch�nh v� th? t? l?p lu?n d? theo doi."],
-  ["Lexical Resource","T�i da ki?m tra collocation, l?p t? v� ch�nh t?."],
-  ["Grammatical Range & Accuracy","T�i da r� chia th�, m?o t?, s? nhi?u v� d?u c�u."]
+  ["Task Achievement / Response","Tôi đã trả lời đủ yêu cầu và nêu overview hoặc quan điểm rõ ràng."],
+  ["Coherence & Cohesion","Mỗi đoạn có một ý chính và thứ tự lập luận dễ theo dõi."],
+  ["Lexical Resource","Tôi đã kiểm tra collocation, lặp từ và chính tả."],
+  ["Grammatical Range & Accuracy","Tôi đã rà chia thì, mạo từ, số nhiều và dấu câu."]
 ];
 function openWriting() {
   const task=writing(selected), r=record(selected), day=selected%7;
   const previous=day===5?record(selected-1).draft:day===6?record(selected-2).draft:"";
-  shell("Writing � Task "+task.task,`<p class="muted">M?c ti�u bu?i h?c � ${task.guide}</p><p class="small"><button type="button" class="btn btn-light" data-mocks>M? Writing m?u & nh?n x�t</button></p><div class="prompt"><p lang="${day===5?"vi":"en"}">${task.prompt}</p>
+  shell("Writing · Task "+task.task,`<p class="muted">Mục tiêu buổi học · ${task.guide}</p><p class="small"><button type="button" class="btn btn-light" data-mocks>Mở Writing mẫu & nhận xét</button></p><div class="prompt"><p lang="${day===5?"vi":"en"}">${task.prompt}</p>
     ${task.table?`<div class="table-scroll"><table><thead><tr><th scope="col">Programme</th><th scope="col">2015</th><th scope="col">2020</th><th scope="col">2025</th></tr></thead><tbody>${task.table.map(row=>`<tr><th scope="row">${row[0]}</th>${row.slice(1).map(n=>`<td>${n}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:""}</div>
-    ${previous?`<details><summary>D?c b?n nh�p tru?c d? s?a</summary><p class="prompt" style="white-space:pre-wrap">${esc(previous)}</p></details>`:""}
-    <div class="actions"><button class="btn btn-light" id="countdown">B?m gi? � ${task.minutes} ph�t</button><output id="clock" class="tag"></output></div>
-    <label class="field" style="margin-top:12px">B�i vi?t ho?c b?n nh�p<textarea id="draft" lang="en" placeholder="Write your response here.">${esc(r.draft)}</textarea></label>
-    <div class="between"><span class="small muted" id="word-count"></span><span class="small muted">T? luu khi nh?p</span></div>
-    <details><summary>R� b�i theo b?n ti�u ch�</summary><div class="checks">${writingChecks.map(([t,d],i)=>`<label><input type="checkbox" data-criterion="${i}" ${r.criteria?.[i]?"checked":""}><span><strong>${t}</strong><br>${d}</span></label>`).join("")}</div>${external(rubric,"Xem rubric IELTS")}</details>
-    <label class="field">Ghi ch� s?a b�i<input id="writing-note" value="${esc(r.note)}" placeholder="M?t l?i c?n s?a ? b�i sau"></label>
+    ${previous?`<details><summary>Đọc bản nháp trước để sửa</summary><p class="prompt" style="white-space:pre-wrap">${esc(previous)}</p></details>`:""}
+    <div class="actions"><button class="btn btn-light" id="countdown">Bấm giờ · ${task.minutes} phút</button><output id="clock" class="tag"></output></div>
+    <label class="field" style="margin-top:12px">Bài viết hoặc bản nháp<textarea id="draft" lang="en" placeholder="Write your response here…">${esc(r.draft)}</textarea></label>
+    <div class="between"><span class="small muted" id="word-count"></span><span class="small muted">Tự lưu khi nhập</span></div>
+    <details><summary>Rà bài theo bốn tiêu chí</summary><div class="checks">${writingChecks.map(([t,d],i)=>`<label><input type="checkbox" data-criterion="${i}" ${r.criteria?.[i]?"checked":""}><span><strong>${t}</strong><br>${d}</span></label>`).join("")}</div>${external(rubric,"Xem rubric IELTS")}</details>
+    <label class="field">Ghi chú sửa bài<input id="writing-note" value="${esc(r.note)}" placeholder="Một lỗi cần sửa ở bài sau"></label>
     <div class="actions" style="margin-top:14px">${external(task.task===1?writingVideo:"https://www.youtube.com/@ieltsliz/videos",task.task===1?"Video Task 1":"Video Task 2")}${completion("writing")}</div>`);
   const countWords=()=>{
     const count=($("draft").value.trim().match(/\S+/g)||[]).length;
-    $("word-count").textContent=`${count} t?${task.words?` � M?c t?i thi?u ${task.words} t?`:" � Bu?i luy?n theo do?n"}`;
+    $("word-count").textContent=`${count} từ${task.words?` · Mốc tối thiểu ${task.words} từ`:" · Buổi luyện theo đoạn"}`;
   };
   countWords();
   $("draft").oninput=e=>{current().draft=e.target.value;countWords();save();};
   $("writing-note").oninput=e=>{current().note=e.target.value;save();};
   $("countdown").onclick=()=>{
-    if(timer){clearInterval(timer);timer=null;$("countdown").textContent="B?m l?i t? d?u";$("clock").textContent="Da d?ng";return;}
+    if(timer){clearInterval(timer);timer=null;$("countdown").textContent="Bấm lại từ đầu";$("clock").textContent="Đã dừng";return;}
     const end=Date.now()+task.minutes*60000;
     const tick=()=>{
       const seconds=Math.max(0,Math.ceil((end-Date.now())/1000));
-      $("clock").textContent=seconds?`${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,"0")}`:"H?t gi?";
-      if(!seconds){clearInterval(timer);timer=null;$("countdown").textContent="B?m l?i t? d?u";}
+      $("clock").textContent=seconds?`${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,"0")}`:"Hết giờ";
+      if(!seconds){clearInterval(timer);timer=null;$("countdown").textContent="Bấm lại từ đầu";}
     };
-    $("countdown").textContent="D?ng d?ng h?";
+    $("countdown").textContent="Dừng đồng hồ";
     timer=setInterval(tick,250);tick();
   };
 }
 function openOther() {
   const week=weeks[weekOf()], day=days[selected%7];
-  shell(day[2],`<p class="prompt">${day[4]}</p><h3>T? v?ng theo ch? d? ${week.theme}</h3><ul lang="en">${week.lex.split("|").map(word=>`<li>${word}</li>`).join("")}</ul><label class="field">C�u v� d?, d�p �n ho?c ghi ch�<textarea id="other-note">${esc(record(selected).otherNote)}</textarea></label><div class="actions" style="margin-top:14px">${external(sample,"T�i li?u IELTS Academic")}${completion("other")}</div>`);
+  shell(day[2],`<p class="prompt">${day[4]}</p><h3>Từ vựng theo chủ đề ${week.theme}</h3><ul lang="en">${week.lex.split("|").map(word=>`<li>${word}</li>`).join("")}</ul><label class="field">Câu ví dụ, đáp án hoặc ghi chú<textarea id="other-note">${esc(record(selected).otherNote)}</textarea></label><div class="actions" style="margin-top:14px">${external(sample,"Tài liệu IELTS Academic")}${completion("other")}</div>`);
   $("other-note").oninput=e=>{current().otherNote=e.target.value;save();};
 }
 document.addEventListener("click",e=>{
@@ -543,9 +543,9 @@ document.addEventListener("submit",e=>{
     const fields=new FormData(form);
     const first=fields.get("first"),second=fields.get("second");
     const status=form.querySelector("[role=status]");
-    if(first&&first===second){status.textContent="Ch?n hai l?i Listening kh�c nhau.";return;}
+    if(first&&first===second){status.textContent="Chọn hai lỗi Listening khác nhau.";return;}
     state.focus={first,second,writing:fields.get("writing")};
-    save();status.textContent="Da c?p nh?t l?ch luy?n.";
+    save();status.textContent="Đã cập nhật lịch luyện.";
     return;
   }
   if(!e.target.matches("form.mock")) return;
@@ -553,7 +553,7 @@ document.addEventListener("submit",e=>{
   const result=Object.fromEntries(new FormData(e.target));
   state.mocks[e.target.dataset.mock]=result;save();
   e.target.querySelector("output").textContent=overall(result);
-  e.target.querySelector("[role=status]").textContent="Da ghi k?t qu?";
+  e.target.querySelector("[role=status]").textContent="Đã ghi kết quả";
 });
 dialog.addEventListener("close",()=>{
   window.speechSynthesis?.cancel();
@@ -568,5 +568,4 @@ render();
 
 </script>
 </body></html>
-
 
